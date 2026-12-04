@@ -1,7 +1,7 @@
 {
   "schema": 7,
   "rules_version": "v0.7.3-fixed",
-  "generated_at": "2026-12-04T08:04:06.616813+00:00",
+  "generated_at": "2026-12-04T21:00:56.590179+00:00",
   "lookback_hours": 72.0,
   "status": "active",
   "overall": {
